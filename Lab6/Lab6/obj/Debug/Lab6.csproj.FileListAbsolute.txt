@@ -1,0 +1,7 @@
+F:\visualpractice\Lab6\Lab6\bin\Debug\Lab6.exe.config
+F:\visualpractice\Lab6\Lab6\bin\Debug\Lab6.exe
+F:\visualpractice\Lab6\Lab6\bin\Debug\Lab6.pdb
+F:\visualpractice\Lab6\Lab6\obj\Debug\Lab6.csproj.AssemblyReference.cache
+F:\visualpractice\Lab6\Lab6\obj\Debug\Lab6.csproj.CoreCompileInputs.cache
+F:\visualpractice\Lab6\Lab6\obj\Debug\Lab6.exe
+F:\visualpractice\Lab6\Lab6\obj\Debug\Lab6.pdb

@@ -1,0 +1,7 @@
+F:\visualpractice\Lab6\exercise3\bin\Debug\exercise3.exe.config
+F:\visualpractice\Lab6\exercise3\bin\Debug\exercise3.exe
+F:\visualpractice\Lab6\exercise3\bin\Debug\exercise3.pdb
+F:\visualpractice\Lab6\exercise3\obj\Debug\exercise3.csproj.AssemblyReference.cache
+F:\visualpractice\Lab6\exercise3\obj\Debug\exercise3.csproj.CoreCompileInputs.cache
+F:\visualpractice\Lab6\exercise3\obj\Debug\exercise3.exe
+F:\visualpractice\Lab6\exercise3\obj\Debug\exercise3.pdb
